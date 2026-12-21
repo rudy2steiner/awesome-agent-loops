@@ -46,6 +46,7 @@ Maintained by [agentloophub.com](https://agentloophub.com) — the loop template
 ## Templates
 
 - [Agent Loop Hub templates](https://agentloophub.com) - Copy-paste loops in a seven-field format (goal, trigger, discover, act, verify, persist, exit) with measured token cost per cycle.
+- [Async job recovery example](https://docs.acedata.cloud/en/concepts/async-tasks) - Uses a saved job ID to resume polling until a terminal result or a check limit.
 - Test-fix loop, content refresh loop, dependency upgrade loop, scrape-and-validate loop - see the library for runnable specs.
 
 ## Runtimes & Harnesses
