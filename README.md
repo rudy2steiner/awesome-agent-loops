@@ -66,6 +66,7 @@ Maintained by [agentloophub.com](https://agentloophub.com) — the loop template
 - [Claude Code `/loop` and `/schedule`](https://code.claude.com/docs/en/scheduled-tasks) - Session-scoped interval loops in the terminal; `/schedule` now creates cloud Routines.
 - [`/loop` vs Desktop vs Cloud vs cron](https://wmedia.es/en/tips/claude-code-schedule-vs-loop-vs-cron) - When to reach for each: open-session, machine-on, or fully hosted.
 - [Headless `claude -p` on system cron](https://www.verdent.ai/guides/claude-code-loop-command) - Let the OS drive the agent on a timer with `--allowedTools` for unattended runs.
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Schedules recurring agent tasks on a designated macOS or Windows desktop, with reusable project context and past results available for review.
 - CI triggers (on push / on schedule) - Loops that live in GitHub Actions.
 - Event triggers - Webhooks, new-issue events, GSC data drops.
 
