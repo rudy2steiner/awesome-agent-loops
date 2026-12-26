@@ -73,6 +73,7 @@ Maintained by [agentloophub.com](https://agentloophub.com) — the loop template
 
 - [Agent QA](https://github.com/vostride/agent-qa) - Natural-language web and mobile application tests with CLI/MCP run results and artifacts for verification steps in coding-agent loops; source-available under FSL-1.1-ALv2.
 - [Bhawna Skills](https://github.com/saketvishal/bhawna-skills) - CLI that checks a proposed coding-agent objective against repository-owned invariants before implementation.
+- [Spiral](https://github.com/krautdawg/spiral-self-improvement-loops) - Claude Code and Codex skill that finds the self-improvement loops worth building in a repo and designs each with a regression test, a separate judge and human approval.
 - Test suites as verify steps - The strongest signal: exit 0 or loop again.
 - Second-model judges - A separate model evaluating "is the goal met?" to avoid self-grading.
 - Diff budgets & change caps - Bounding how much a single cycle is allowed to touch.
