@@ -59,6 +59,7 @@ Maintained by [agentloophub.com](https://agentloophub.com) — the loop template
 - [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator for coding-agent loops: task start opens a dedicated branch and worktree per task, edits and tests happen there, and a risk-based merge queue verifies and lands each change with receipts stored in the repository.
 - [Orbi](https://github.com/orbi-build/orbi) - Issue-to-release loop on a systemd or launchd timer: picks up GitHub Issues labeled `ai-ready`, codes in an isolated worktree, opens a PR, has a separate review session check it against the issue's acceptance criteria, sends findings back for another round, and merges and tags a release only after the review passes.
 - [Agon](https://github.com/AutoResearch-Factory/Agon) - Claude Code plugin that runs research as closed plan, implement, audit, and review loops, from a one-line topic to running experiments.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Persistent MCP rooms and a local SQLite desktop hub connecting coding agents across 15 harnesses via `@mention` wakes, `/loop` schedules, and OKR triggers.
 
 ## Scheduling & Triggers
 
